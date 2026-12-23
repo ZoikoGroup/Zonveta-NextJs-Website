@@ -21,7 +21,7 @@ export default function Legal() {
       <div className="border-t border-[#3a4146] pb-[43px] pt-[19px]">
         <div className="mx-auto max-w-[1440px] px-6 lg:px-12">
           <p className="text-[13px] leading-5 text-[#8d969b]">
-            © 2026 [Zonveta legal entity, to be verified]. All rights reserved.
+            © 2026 Zonveta. All rights reserved.
           </p>
           <nav
             aria-label="Legal"
